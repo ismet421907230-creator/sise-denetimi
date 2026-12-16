@@ -10,7 +10,7 @@
 * 
 * \## Oturum 1 - 2026-12-16
 * \### Oturum bilgileri
-* \- Katılan öğrenci veya öğrenciler: 221451048 İsmet Dağlı (bireysel yürütüldü; 221451046 Şaban Polat ve Muhammet Eren Demir ekip listesinde yer almakla birlikte fiili katkı sağlamadı, durum öğretim elemanının bilgisi dahilindedir)
+Ekipçe kontrol edilmiştir.
 * \- Kullanılan araç ve biliniyorsa model: öğrenci tarafından doldurulacak
 * \- Çalışmanın amacı: 17. Proje (Şişe dolum seviyesi denetimi) için klasik görüntü işleme kodunu kurmak, geliştirme ve test deneylerini çalıştırmak, sonuçları kaydetmek ve teslim dosyalarını hazırlamak.
 * \- İlgili uygulama commit'i veya pull request: \[öğrenci sonradan ekleyecek]

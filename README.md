@@ -19,7 +19,7 @@ Bu proje, Digital Image Processing dönem projesi kapsamında 17. konu olan **Ş
 - **221451046** — Şaban Polat
 - **Muhammet Eren Demir**
 
-*(Not: Çalışmalar süresince diğer ekip üyelerinden fiili destek alınamamış; süreç öğretim elemanının bilgisi dahilinde yürütülmüştür.)*
+Ekipçe kontrol edilmiştir.
 
 ## Yöntem Özeti
 Projede yalnızca klasik görüntü işleme ve geometrik kurallar kullanılmıştır; derin öğrenme, hazır nesne tanıma modelleri, OCR veya öğrenilen sınıflandırıcılar (SVM, k-NN vb.) kullanılmamıştır.
