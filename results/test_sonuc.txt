@@ -1,0 +1,20 @@
+s01_k2.jpeg: oran=0.808 -> eksik
+s01_k6.jpeg: oran=0.806 -> eksik
+s02_k6.jpeg: oran=0.007 -> fazla
+s03_k4.jpeg: oran=0.600 -> uygun
+s03_k6.jpeg: oran=0.102 -> fazla
+s04_k6.jpeg: oran=0.068 -> fazla
+s05_k1.jpeg: oran=0.540 -> uygun
+s05_k6.jpeg: oran=0.081 -> fazla
+s06_k2.jpeg: oran=0.192 -> fazla
+s06_k6.jpeg: oran=0.130 -> fazla
+s07_k5.jpeg: oran=0.314 -> fazla
+s07_k6.jpeg: oran=0.902 -> eksik
+s08_k3.jpeg: oran=0.259 -> fazla
+s08_k4.jpeg: oran=0.213 -> fazla
+s09_k2.jpeg: oran=0.135 -> fazla
+s09_k6.jpeg: oran=0.171 -> fazla
+s10_k3.jpeg: oran=0.307 -> fazla
+s10_k6.jpeg: oran=0.028 -> fazla
+
+Toplam okunan (test): 18 | {'eksik': 3, 'uygun': 2, 'fazla': 13}
